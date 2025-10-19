@@ -7,3 +7,12 @@ Highlight areas of Sydney that have:
 * Fewer public transport options
 * Fewer public schools
 * Fewer public hospitals
+
+## Neighbourhood Monopoly
+
+Create a monopoly game based on house prices in an area of the city of your choosing
+
+## Billionaire Bust
+
+Compare what the wealth of the world's top billionaires could buy
+Maybe make this into a mini game?
