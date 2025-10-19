@@ -30,3 +30,5 @@ Sydney often has "Southernly buster" winds that sweep through with very strong w
 
 * Offer a simple mobile / desktop alert
 * use BOM / other weather data
+* https://openweathermap.org/api
+* https://www.youtube.com/watch?v=GuA0_Z1llYU
