@@ -7,6 +7,7 @@ Highlight areas of Sydney that have:
 * Fewer public transport options
 * Fewer public schools
 * Fewer public hospitals
+* Polling stations
 
 ## Neighbourhood Monopoly
 
