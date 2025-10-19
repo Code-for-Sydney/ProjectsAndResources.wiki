@@ -2,7 +2,9 @@
 
 Track how rental prices have increased in Sydney over time
 
-https://github.com/Code-for-Sydney/rentalhistory
+* https://github.com/Code-for-Sydney/rentalhistory
+* [Old Listings - Australian Historical Property Data](https://www.oldlistings.com.au/)
+* [Inside AirBNB](https://insideairbnb.com/get-the-data/)
 
 ## Supermarket price comparison
 
@@ -10,5 +12,4 @@ An online database would let you look up a product and compare it between superm
 
 https://pluralistic.net/2025/01/25/potatotrac/
 
-[Inside AirBNB](https://insideairbnb.com/get-the-data/)
 
