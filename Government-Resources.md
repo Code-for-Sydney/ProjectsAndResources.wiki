@@ -6,3 +6,5 @@ https://digital.atlas.gov.au/
 Possibly also:
 * Crowd source tagging datasets
 * random dataset of the day
+
+[UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
