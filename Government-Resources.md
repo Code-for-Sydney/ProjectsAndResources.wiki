@@ -7,4 +7,7 @@ Possibly also:
 * Crowd source tagging datasets
 * random dataset of the day
 
+## Other resources
+
+[Data.gov](https://data.gov.au/home)
 [UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
