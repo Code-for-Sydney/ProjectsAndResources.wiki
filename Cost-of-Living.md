@@ -10,3 +10,5 @@ An online database would let you look up a product and compare it between superm
 
 https://pluralistic.net/2025/01/25/potatotrac/
 
+[Inside AirBNB](https://insideairbnb.com/get-the-data/)
+
