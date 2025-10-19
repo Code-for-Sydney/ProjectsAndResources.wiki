@@ -24,4 +24,9 @@ https://2023.hackerspace.govhack.org/projects/corporation_emissions_rating_syste
 There is a map to show buildings in Australia and their energy efficiency, but it could be a lot better
 https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building
 
-# Resources
+## Southernly Buster Alert
+
+Sydney often has "Southernly buster" winds that sweep through with very strong winds and a huge drop in temperature
+
+* Offer a simple mobile / desktop alert
+* use BOM / other weather data
