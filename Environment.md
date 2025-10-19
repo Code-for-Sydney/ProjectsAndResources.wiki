@@ -1,5 +1,3 @@
-# Projects
-
 ## Whale Watching
 
 Create a mobile application for logging whale sightings. 
