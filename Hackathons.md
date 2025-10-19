@@ -18,3 +18,5 @@ International free hackathon organised by many global space agencies to use gove
 * Sydney and Universal events
 
 https://www.spaceappschallenge.org/
+
+2025 Code for Sydney Entry https://github.com/Code-for-Sydney/CodeForSeedney
