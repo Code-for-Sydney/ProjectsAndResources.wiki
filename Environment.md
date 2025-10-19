@@ -32,3 +32,8 @@ Sydney often has "Southernly buster" winds that sweep through with very strong w
 * use BOM / other weather data
 * https://openweathermap.org/api
 * https://www.youtube.com/watch?v=GuA0_Z1llYU
+
+## Wildfire tracker
+
+* Fires Near Me clone
+* https://www.youtube.com/watch?v=ontX4zfVqK8
