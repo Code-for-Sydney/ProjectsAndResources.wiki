@@ -10,3 +10,7 @@ Crowd source - have people be able to report that there is an ice cream boat at 
 https://www.weekendnotes.com/the-coffee-man-of-middle-harbour/
 https://www.smh.com.au/national/nsw/the-boating-barista-who-brings-coffee-to-sydney-harbour-s-rich-and-powerful-20210101-p56r78.html
 https://www.nrma.com.au/blog/community/meet-boating-barista-garry-white
+
+## Beach Crowd counter
+
+Use the beach web cameras to give an idea of how busy the Sydney beaches are
