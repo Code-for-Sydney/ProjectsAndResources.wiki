@@ -9,3 +9,9 @@ Track how Instagram / TikTok reels steer your viewing based on the initial accou
 ## Deep fakes
 
 Detect deep fake content
+
+## Find out personal details from facial information
+
+Reverse image search 
+https://www.youtube.com/watch?v=GkF6WCp1Iro
+Possibly good data set https://thewhiterosesociety.writeas.com/
