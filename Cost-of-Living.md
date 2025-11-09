@@ -12,4 +12,10 @@ An online database would let you look up a product and compare it between superm
 
 https://pluralistic.net/2025/01/25/potatotrac/
 
+## Fridge tracker
+
+Have a small (IR?) camera that can track how long objects have been the fridge and give alerts. 
+It would need to take into account that objects will move around
+Might need an extra camera for the door
+
 
