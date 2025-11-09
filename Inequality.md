@@ -9,6 +9,7 @@ Highlight areas of Sydney that have:
 * Fewer public hospitals
 * Polling stations
 * Sports facilities
+* Renewable power (eg more apartments)
 
 ## Neighbourhood Monopoly
 
