@@ -14,3 +14,9 @@ https://www.nrma.com.au/blog/community/meet-boating-barista-garry-white
 ## Beach Crowd counter
 
 Use the beach web cameras to give an idea of how busy the Sydney beaches are
+
+## Bluebottle alert
+
+Coud also be used for bioluminescent algae
+
+## Coastal Erosion monitoring
