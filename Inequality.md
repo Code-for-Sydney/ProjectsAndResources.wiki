@@ -11,6 +11,10 @@ Highlight areas of Sydney that have:
 * Sports facilities
 * Renewable power (eg more apartments)
 
+## Homeless Resources
+
+Map resources that could be useful for homeless people
+
 ## Neighbourhood Monopoly
 
 Create a monopoly game based on house prices in an area of the city of your choosing
