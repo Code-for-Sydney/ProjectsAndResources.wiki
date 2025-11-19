@@ -15,6 +15,14 @@ https://www.nrma.com.au/blog/community/meet-boating-barista-garry-white
 
 Use the beach web cameras to give an idea of how busy the Sydney beaches are
 
+* https://www.youtube.com/watch?v=la_y_sZCngs
+
+* https://visionusecases.com/usecases/crowd-density-estimation/
+* https://github.com/zaki1003/YOLO-CROWD
+* https://github.com/dylran/crowddiff
+* https://github.com/gjy3035/Awesome-Crowd-Counting#leaderboard
+* https://github.com/Tikam02/CrowdEstimation
+
 ## Bluebottle alert
 
 Coud also be used for bioluminescent algae
