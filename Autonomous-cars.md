@@ -24,3 +24,6 @@ https://www.youtube.com/watch?v=VziyuXFoods
 
 https://github.com/cybergalactic/PythonVehicleSimulator
 
+Donkey simulator
+
+https://docs.donkeycar.com/guide/deep_learning/simulator/
