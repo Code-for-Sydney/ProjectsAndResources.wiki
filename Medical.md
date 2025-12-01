@@ -1,4 +1,4 @@
-Anonymous contact tracing
+## Anonymous contact tracing
 
 - Sexual diseases
 - Genetic diseases
