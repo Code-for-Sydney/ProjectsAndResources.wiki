@@ -35,3 +35,9 @@ Sydney often has "Southernly buster" winds that sweep through with very strong w
 
 * Fires Near Me clone
 * https://www.youtube.com/watch?v=ontX4zfVqK8
+
+## Climate monitoring tools / API
+
+* https://climatetrace.org/
+* https://www.earthgenome.org/
+* https://www.wri.org/initiatives/climate-watch
