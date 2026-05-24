@@ -76,9 +76,9 @@
 
 ## Council
 
-* [City of Sydney Open Data](https://data.cityofsydney.nsw.gov.au/pages/open-data)
+[City of Sydney Open Data](https://data.cityofsydney.nsw.gov.au/pages/open-data)
 
 ## Other resources
 
-* [UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
+[UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
 [Auspost API](https://developers.auspost.com.au/apis/explorer)
