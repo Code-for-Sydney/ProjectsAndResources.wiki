@@ -82,3 +82,5 @@
 
 [UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
 [Auspost API](https://developers.auspost.com.au/apis/explorer)
+
+[OSINT Australia](https://unishka.substack.com/p/osint-of-australia)
