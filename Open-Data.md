@@ -1,7 +1,3 @@
-## Global
-
-[Wikidata](https://www.mediawiki.org/wiki/API:Action_API)
-
 ## Federal
 
 [Digital Atlas](https://digital.atlas.gov.au/)
@@ -70,5 +66,7 @@
 
 [UNSW City Futures Research Centre](https://citydata.ada.unsw.edu.au/organization/unsw-city-futures-research-centre)
 [Auspost API](https://developers.auspost.com.au/apis/explorer)
+
+[Wikidata](https://www.mediawiki.org/wiki/API:Action_API)
 
 [OSINT Australia](https://unishka.substack.com/p/osint-of-australia)
