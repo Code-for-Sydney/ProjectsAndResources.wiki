@@ -1,3 +1,11 @@
+[Open Streetmap](https://wiki.openstreetmap.org/wiki/API)
+
+[Open Route Service](https://openrouteservice.org/dev/#/api-docs/geocode)
+
+[Opensky aircraft API](https://openskynetwork.github.io/opensky-api/)
+
+[ADSB.lol](https://api.adsb.lol/docs)
+
 # Visualize route / map data
 
 https://geojson.io/
