@@ -2,10 +2,6 @@
 
 [Wikidata](https://www.mediawiki.org/wiki/API:Action_API)
 
-[Open Meteo - free weather and climate API](https://open-meteo.com/)
-
-[NASA APIs](https://api.nasa.gov/)
-
 ## Federal
 
 [Digital Atlas](https://digital.atlas.gov.au/)
