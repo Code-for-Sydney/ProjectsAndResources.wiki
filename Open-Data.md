@@ -1,18 +1,10 @@
 ## Global
 
-[Open Streetmap](https://wiki.openstreetmap.org/wiki/API)
-
-[Open Route Service](https://openrouteservice.org/dev/#/api-docs/geocode)
-
 [Wikidata](https://www.mediawiki.org/wiki/API:Action_API)
 
 [Open Meteo - free weather and climate API](https://open-meteo.com/)
 
 [NASA APIs](https://api.nasa.gov/)
-
-[Opensky aircraft API](https://openskynetwork.github.io/opensky-api/)
-
-[ADSB.lol](https://api.adsb.lol/docs)
 
 ## Federal
 
